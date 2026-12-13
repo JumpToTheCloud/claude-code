@@ -1,0 +1,25 @@
+{
+  "description": "Auto-approve the read-only tools of this plugin's Kubernetes MCP server (they only read the local cluster behind the dedicated kubeconfig; write and exec tools keep prompting), and ask before a Bash command (kubectl, helm, clusterctl, or a make install/uninstall/deploy/undeploy/run/test-e2e target) would reach a Kubernetes context that is not a local cluster.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__plugin_kubernetes-toolkit_kubernetes__(api_resources_list|configuration_view|events_list|namespaces_list|nodes_log|nodes_stats_summary|pods_get|pods_list|pods_list_in_namespace|pods_log|resources_get|resources_list)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/approve-read-only.sh"
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/guard-cluster-context.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

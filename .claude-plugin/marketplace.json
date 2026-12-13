@@ -27,6 +27,16 @@
       },
       "category": "productivity",
       "keywords": ["atlassian", "jira", "confluence", "mcp"]
+    },
+    {
+      "name": "kubernetes-toolkit",
+      "source": "./plugins/kubernetes-toolkit",
+      "description": "Kubernetes development: a Kubernetes MCP server confined to a local-cluster kubeconfig, a guard that asks before cluster commands reach a non-local context, kubebuilder/controller-runtime and Kind skills, and a read-only cluster debugger agent",
+      "author": {
+        "name": "jumptothecloud"
+      },
+      "category": "development",
+      "keywords": ["kubernetes", "kubebuilder", "controller-runtime", "operators", "kind", "mcp"]
     }
   ]
 }
