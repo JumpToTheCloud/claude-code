@@ -1,0 +1,9 @@
+{
+  "name": "kubernetes-toolkit",
+  "description": "Kubernetes development for Claude Code: a Kubernetes MCP server confined to a dedicated local-cluster kubeconfig, a guard that asks before kubectl/helm/clusterctl or deploy targets reach a non-local context, skills for kubebuilder/controller-runtime operators and Kind local clusters, and a read-only cluster debugger agent",
+  "version": "0.0.0",
+  "author": {
+    "name": "jumptothecloud",
+    "email": "accounts@jumptothecloud.tech"
+  }
+}

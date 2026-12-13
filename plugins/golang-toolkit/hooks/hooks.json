@@ -1,0 +1,16 @@
+{
+  "description": "Format every Go file Claude writes or edits with gofmt, so formatting never fails the build or the linter. A file gofmt cannot parse is reported back to Claude.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"${CLAUDE_PLUGIN_ROOT}\"/hooks/gofmt-on-edit.sh"
+          }
+        ]
+      }
+    ]
+  }
+}

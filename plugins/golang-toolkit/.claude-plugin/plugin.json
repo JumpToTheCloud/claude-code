@@ -1,0 +1,17 @@
+{
+  "name": "golang-toolkit",
+  "description": "Go development for Claude Code: idiomatic Go and Go testing skills grounded in the official Go documentation, a hook that gofmt-formats every Go file Claude edits, and the gopls language server",
+  "version": "0.0.0",
+  "author": {
+    "name": "jumptothecloud",
+    "email": "accounts@jumptothecloud.tech"
+  },
+  "lspServers": {
+    "gopls": {
+      "command": "gopls",
+      "extensionToLanguage": {
+        ".go": "go"
+      }
+    }
+  }
+}

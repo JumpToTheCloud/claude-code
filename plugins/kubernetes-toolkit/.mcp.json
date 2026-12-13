@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kubernetes": {
+      "command": "npx",
+      "args": ["-y", "kubernetes-mcp-server@0.2.0"],
+      "env": {
+        "KUBECONFIG": "${HOME}/.kube/claude-mcp.kubeconfig"
+      }
+    }
+  }
+}
