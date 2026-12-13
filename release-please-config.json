@@ -46,6 +46,18 @@
           "jsonpath": "$.version"
         }
       ]
+    },
+    "plugins/golang-toolkit": {
+      "release-type": "simple",
+      "component": "golang-toolkit",
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": [
+        {
+          "type": "json",
+          "path": ".claude-plugin/plugin.json",
+          "jsonpath": "$.version"
+        }
+      ]
     }
   }
 }

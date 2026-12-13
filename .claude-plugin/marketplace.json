@@ -37,6 +37,16 @@
       },
       "category": "development",
       "keywords": ["kubernetes", "kubebuilder", "controller-runtime", "operators", "kind", "mcp"]
+    },
+    {
+      "name": "golang-toolkit",
+      "source": "./plugins/golang-toolkit",
+      "description": "Go development: idiomatic Go and Go testing skills from the official Go documentation, automatic gofmt on edited Go files, and the gopls language server",
+      "author": {
+        "name": "jumptothecloud"
+      },
+      "category": "development",
+      "keywords": ["go", "golang", "testing", "gofmt", "gopls", "lsp"]
     }
   ]
 }
